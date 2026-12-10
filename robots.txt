@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-b-t32-calculadora-de-roi-esg.pages.dev/sitemap.xml
